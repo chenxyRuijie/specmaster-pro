@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpecMaster Pro - 规格管理及测试系统</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header h1 { font-size: 24px; }
+        .user-info { display: flex; gap: 15px; align-items: center; }
+        .logout-btn {
+            color: white;
+            text-decoration: none;
+            padding: 6px 12px;
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 4px;
+        }
+        .nav {
+            background: white;
+            padding: 0 30px;
+            border-bottom: 1px solid #e8e8e8;
+            display: flex;
+            gap: 30px;
+        }
+        .nav a {
+            padding: 15px 0;
+            color: #666;
+            text-decoration: none;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s;
+        }
+        .nav a:hover, .nav a.active {
+            color: #667eea;
+            border-bottom-color: #667eea;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            transition: transform 0.3s;
+        }
+        .stat-card:hover { transform: translateY(-2px); }
+        .stat-card .label { color: #666; font-size: 14px; margin-bottom: 8px; }
+        .stat-card .value { font-size: 32px; font-weight: 700; color: #667eea; }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .feature-list { list-style: none; }
+        .feature-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            justify-content: space-between;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: all 0.3s;
+        }
+        .btn:hover { background: #5a6fd6; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>📊 SpecMaster Pro - 规格管理及测试系统</h1>
+        <div class="user-info">
+            <span>👤 {{ user }}</span>
+            <a href="/logout" class="logout-btn">退出</a>
+        </div>
+    </div>
+    
+    <div class="nav">
+        <a href="/" class="active">📈 仪表盘</a>
+        <a href="/specs">📋 规格管理</a>
+        <a href="/test">🧪 测试管理</a>
+        <a href="/plans">📅 测试计划</a>
+        <a href="/reports">📊 报告中心</a>
+    </div>
+    
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="label">📋 总规格数</div>
+                <div class="value">{{ stats.total_specs | default(0) }}</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">🧪 测试用例</div>
+                <div class="value">{{ stats.test_cases | default(0) }}</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">📅 测试计划</div>
+                <div class="value">{{ stats.test_plans | default(0) }}</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">✅ 已完成计划</div>
+                <div class="value">{{ stats.completed_plans | default(0) }}</div>
+            </div>
+        </div>
+        
+        <div class="card-grid">
+            <div class="card">
+                <h3>🚀 快速开始</h3>
+                <ul class="feature-list">
+                    <li>
+                        <span>1. 导入母表数据</span>
+                        <span>✓ 已完成</span>
+                    </li>
+                    <li>
+                        <span>2. 创建测试用例</span>
+                        <a href="/test" class="btn">去创建</a>
+                    </li>
+                    <li>
+                        <span>3. 制定测试计划</span>
+                        <a href="/plans" class="btn">去制定</a>
+                    </li>
+                    <li>
+                        <span>4. 执行测试并生成报告</span>
+                        <a href="/plans" class="btn">去执行</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>📊 系统功能</h3>
+                <ul class="feature-list">
+                    <li>📋 规格管理 - 增删改查、搜索、导出</li>
+                    <li>🧪 测试用例 - 创建、管理、关联规格</li>
+                    <li>📅 测试计划 - 制定计划、分配任务</li>
+                    <li>✅ 测试执行 - 记录结果、跟踪进度</li>
+                    <li>📊 报告中心 - 统计报表、数据导出</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

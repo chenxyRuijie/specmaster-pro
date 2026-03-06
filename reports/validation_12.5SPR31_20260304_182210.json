@@ -1,0 +1,57 @@
+{
+  "project": "12.5SPR31",
+  "validated_at": "2026-03-04T18:22:10.694981",
+  "master_version": "sample_v1",
+  "summary": {
+    "total_specs": 105,
+    "errors": 0,
+    "warnings": 2,
+    "product_models": [
+      "(JR2C+)S6930-2C",
+      "(JR2)S6910-3C"
+    ],
+    "coverage": {
+      "by_component": {},
+      "by_feature": {},
+      "overall": {}
+    }
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "type": "MISSING_TESTCASE",
+      "level": "warning",
+      "message": "发现 3 条已支持规格缺少测试用例ID"
+    },
+    {
+      "type": "UNCLOSED_SPECS",
+      "level": "warning",
+      "message": "发现 12 条规格未闭环",
+      "breakdown": {
+        "未闭环": 12
+      }
+    }
+  ],
+  "product_matrix": {
+    "(JR2C+)S6930-2C": {
+      "passed": 93,
+      "failed": 3,
+      "partial": 0,
+      "pending": 9,
+      "not_supported": 0,
+      "unknown": 0
+    },
+    "(JR2)S6910-3C": {
+      "passed": 102,
+      "failed": 0,
+      "partial": 0,
+      "pending": 3,
+      "not_supported": 0,
+      "unknown": 0
+    }
+  },
+  "recommendations": [
+    "【建议】为已支持规格补充测试用例",
+    "【建议】推进未闭环规格的验收工作"
+  ]
+}

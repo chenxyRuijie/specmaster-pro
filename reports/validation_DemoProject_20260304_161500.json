@@ -1,0 +1,51 @@
+{
+  "project": "DemoProject",
+  "validated_at": "2026-03-04T16:15:00.497447",
+  "master_version": "sample_v1",
+  "summary": {
+    "total_specs": 42,
+    "errors": 0,
+    "warnings": 2,
+    "coverage": {
+      "by_component": {
+        "srv6": {
+          "total": 1,
+          "covered": 1,
+          "coverage_rate": 100.0
+        },
+        "sw-sda-dnx-base": {
+          "total": 4,
+          "covered": 4,
+          "coverage_rate": 100.0
+        },
+        "switch_mpls": {
+          "total": 20,
+          "covered": 20,
+          "coverage_rate": 100.0
+        },
+        "switch_sda_dnx": {
+          "total": 17,
+          "covered": 17,
+          "coverage_rate": 100.0
+        }
+      },
+      "by_feature": {}
+    }
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "type": "MISSING_TEST_STEPS",
+      "level": "warning",
+      "message": "发现 18 条规格缺少test_steps"
+    },
+    {
+      "type": "MISSING_EXPECTED_RESULT",
+      "level": "warning",
+      "message": "发现 18 条规格缺少expected_result"
+    }
+  ],
+  "recommendations": [
+    "建议补充 2 个警告项的信息"
+  ]
+}

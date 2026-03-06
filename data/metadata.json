@@ -1,0 +1,325 @@
+{
+  "master": {
+    "v2024.3": {
+      "file": "data/master/master_v2024.3.xlsx",
+      "imported_at": "2026-03-04T15:43:35.872028",
+      "row_count": 20
+    },
+    "sample_v1": {
+      "file": "data/master/master_sample_v1.xls",
+      "hash": "bb9fd4a300b3c887",
+      "imported_at": "2026-03-04T16:15:28.610598",
+      "row_count": 42,
+      "columns": [
+        "文档ID",
+        "文档名称",
+        "数据表",
+        "文档负责人",
+        "组件ID",
+        "组件名",
+        "SRSID",
+        "规格编号",
+        "一级特性",
+        "二级特性",
+        "三级特性",
+        "四级特性",
+        "五级特性",
+        "六级特性",
+        "首次支持项目",
+        "规格属性",
+        "优先级",
+        "具体UI命令",
+        "遵循的标准",
+        "开发负责人",
+        "原始需求id",
+        "项目需求id",
+        "测试负责人",
+        "规格有效性/自动化性",
+        "不可自动化分类",
+        "自动化备注",
+        "用例ID",
+        "用例包",
+        "用例名称",
+        "用例描述",
+        "测试步骤",
+        "期望结果",
+        "脚本ID",
+        "自动化负责人",
+        "常用"
+      ],
+      "source": "/root/openclaw/kimi/downloads/19cb7e23-8612-87ed-8000-00001f3b5c3a_SRS_2_.xls",
+      "stats": {
+        "total_specs": 42,
+        "unique_srsids": 42,
+        "unique_components": 4,
+        "by_feature_l1": {
+          "Segment Routing Features": 42
+        },
+        "by_attr": {
+          "功能": 20,
+          "限制": 10,
+          "性能": 8,
+          "容量": 4
+        },
+        "by_validity": {
+          "适合入库工厂": 38,
+          "不适合入库工厂": 4
+        }
+      }
+    },
+    "SRS总表_20250305": {
+      "file": "data/master/master_SRS总表_20250305.csv",
+      "hash": "f42765be03798f50",
+      "imported_at": "2026-03-05T11:12:15.463964",
+      "row_count": 51310,
+      "file_size_mb": 66.17,
+      "is_large_file": true,
+      "columns": [
+        "ĵID",
+        "ĵ",
+        "ݱ",
+        "ĵ.1",
+        "ID",
+        "Unnamed: 5",
+        "SRSID",
+        "Unnamed: 7",
+        "һ",
+        "Unnamed: 9",
+        "Unnamed: 10",
+        "ļ",
+        "弶",
+        "Unnamed: 13",
+        "״֧Ŀ",
+        "Unnamed: 15",
+        "ȼ",
+        "UI",
+        "ѭı׼",
+        "Unnamed: 19",
+        "ԭʼid",
+        "Ŀid",
+        "Ը",
+        "ID.1",
+        "ID.2",
+        "BUGID",
+        "Unnamed: 26",
+        "Unnamed: 27",
+        "Unnamed: 28",
+        "Բ",
+        "Unnamed: 30",
+        "ʷĿ",
+        "ʷƷ",
+        "űID",
+        "ű״̬",
+        "űά״̬",
+        "űȶ",
+        "Unnamed: 37"
+      ],
+      "detected_cols": {
+        "core": {
+          "spec_id": "SRSID",
+          "test_case_id": "ID"
+        },
+        "product_models": [],
+        "project_meta": []
+      },
+      "stats": {
+        "total_specs": 51310,
+        "columns_count": 38,
+        "components": {},
+        "priority_distribution": {},
+        "processed_chunks": 11
+      },
+      "source": "data/master/SRS总表_merged.csv",
+      "description": "交换机专业线规格总表"
+    }
+  },
+  "current_master": "SRS总表_20250305",
+  "projects": {
+    "Project_X": {
+      "master_version": "v2024.3",
+      "file": "data/projects/Project_X/Project_X_specs.xlsx",
+      "status": "active"
+    },
+    "DemoProject": {
+      "created_at": "2026-03-04T16:14:46.218175",
+      "master_version": "sample_v1",
+      "file": "data/projects/DemoProject/DemoProject_specs.xlsx",
+      "status": "active",
+      "spec_count": 42,
+      "filter_by": {
+        "一级特性": "Segment Routing Features"
+      }
+    },
+    "Demo_Project": {
+      "created_at": "2026-03-04T16:15:33.452842",
+      "master_version": "sample_v1",
+      "file": "data/projects/Demo_Project/Demo_Project_specs.xlsx",
+      "status": "active",
+      "filter_condition": null,
+      "row_count": 42
+    },
+    "12.5SPR31": {
+      "imported_at": "2026-03-04T18:21:13.554325",
+      "master_version": "sample_v1",
+      "file": "data/projects/12.5SPR31/12.5SPR31_specs.xlsx",
+      "status": "active",
+      "spec_count": 105,
+      "columns": [
+        "SRSID",
+        "规格编号",
+        "优先级",
+        "一级规格",
+        "二级规格",
+        "三级规格",
+        "四级规格",
+        "五级规格",
+        "六级规格",
+        "原始需求ID",
+        "规格属性",
+        "测试负责人",
+        "用例ID",
+        "用例包",
+        "脚本ID",
+        "测试验收策略",
+        "项目代码变化实际新增及修订规格",
+        "具体UI命令",
+        "遵循的标准",
+        "开发负责人",
+        "专业组",
+        "首次支持项目",
+        "(JR2C+)S6930-2C",
+        "(JR2)S6910-3C",
+        "闭环"
+      ],
+      "detected_cols": {
+        "core": {
+          "spec_id": "SRSID",
+          "spec_code": "规格编号",
+          "first_project": "首次支持项目",
+          "priority": "优先级",
+          "test_case_id": "用例ID",
+          "test_case_pkg": "用例包"
+        },
+        "product_models": [
+          "(JR2C+)S6930-2C",
+          "(JR2)S6910-3C"
+        ],
+        "project_meta": [
+          "闭环"
+        ]
+      },
+      "product_models": [
+        "(JR2C+)S6930-2C",
+        "(JR2)S6910-3C"
+      ],
+      "stats": {
+        "total_specs": 105,
+        "product_coverage": {
+          "(JR2C+)S6930-2C": {
+            "pending": 9,
+            "passed": 93,
+            "failed": 3
+          },
+          "(JR2)S6910-3C": {
+            "pending": 3,
+            "passed": 102
+          }
+        },
+        "closure_status": {
+          "闭环": 93,
+          "未闭环": 12
+        }
+      }
+    }
+  },
+  "history": [
+    {
+      "action": "IMPORT_MASTER",
+      "description": "导入母表 sample_v1",
+      "data": {
+        "version": "sample_v1",
+        "rows": 42,
+        "components": {
+          "switch_mpls": 20,
+          "switch_sda_dnx": 17,
+          "sw-sda-dnx-base": 4,
+          "srv6": 1
+        }
+      },
+      "timestamp": "2026-03-04T16:14:20.140691"
+    },
+    {
+      "action": "CREATE_PROJECT",
+      "description": "创建项目 DemoProject",
+      "data": {
+        "project": "DemoProject",
+        "spec_count": 42,
+        "filter": {
+          "一级特性": "Segment Routing Features"
+        }
+      },
+      "timestamp": "2026-03-04T16:14:46.218195"
+    },
+    {
+      "action": "IMPORT_MASTER",
+      "description": "导入母表版本 sample_v1",
+      "data": {
+        "version": "sample_v1",
+        "rows": 42,
+        "columns": 35,
+        "stats": {
+          "total_specs": 42,
+          "unique_srsids": 42,
+          "unique_components": 4,
+          "by_feature_l1": {
+            "Segment Routing Features": 42
+          },
+          "by_attr": {
+            "功能": 20,
+            "限制": 10,
+            "性能": 8,
+            "容量": 4
+          },
+          "by_validity": {
+            "适合入库工厂": 38,
+            "不适合入库工厂": 4
+          }
+        }
+      },
+      "timestamp": "2026-03-04T16:15:28.610628"
+    },
+    {
+      "action": "CREATE_PROJECT",
+      "description": "创建项目 Demo_Project",
+      "data": {
+        "project": "Demo_Project",
+        "master_version": "sample_v1",
+        "rows": 42
+      },
+      "timestamp": "2026-03-04T16:15:33.452856"
+    },
+    {
+      "action": "IMPORT_PROJECT",
+      "description": "导入项目 12.5SPR31",
+      "data": {
+        "project": "12.5SPR31",
+        "spec_count": 105,
+        "products": [
+          "(JR2C+)S6930-2C",
+          "(JR2)S6910-3C"
+        ]
+      },
+      "timestamp": "2026-03-04T18:21:13.554348"
+    },
+    {
+      "action": "IMPORT_MASTER",
+      "description": "导入母表 SRS总表_20250305 (大文件)",
+      "data": {
+        "version": "SRS总表_20250305",
+        "rows": 51310,
+        "size_mb": 66.17
+      },
+      "timestamp": "2026-03-05T11:12:15.464024"
+    }
+  ]
+}

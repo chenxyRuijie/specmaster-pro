@@ -1,0 +1,13 @@
+{
+  "project": "Demo_Project",
+  "validated_at": "2026-03-04T16:16:11.685985",
+  "master_version": "sample_v1",
+  "summary": {
+    "total_specs": 42,
+    "errors": 0,
+    "warnings": 0,
+    "status": "PASS"
+  },
+  "errors": [],
+  "warnings": []
+}
